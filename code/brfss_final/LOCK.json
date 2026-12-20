@@ -1,0 +1,21 @@
+{
+ "code_sha256": "f661e3d3ec916cd2538079fa1066cd6ac96fe376911633c6291d00648fe7e37c",
+ "locked_at": "2026-12-18T01:52:12+03:00",
+ "locked_by": "the researcher (Dr. Mowafaq Alzboon), by the words «أقفل الخطة» in chat",
+ "plan": "MowafaqScholar project diabetes-fairness-over-time-brfss (MS-2026-007), methodology 3.3 sections 1-17",
+ "files": {
+  "brfss_data.py": "3bebc08736d2e64dfbe26b607552ba1833d65c8dba61d0e597973ea7c5ce2c44",
+  "brfss_models.py": "675bcf73410921ab30c6a2fdc416910c03f77bfdfe2b20431a51cd66b64dae6d",
+  "brfss_analysis.py": "9f9056fe5d164024e7c506d12be1b958fedd641bfc208d5e85a1cee491b53f50",
+  "brfss_performance.py": "926d5f8ae516ce9dafbc78b9ce93b49e1d4dc88f6a8a44b6b17fb9c6a0cb1efa",
+  "brfss_run.py": "8e49ed1f0fcc9f9200bf104b805da1146f32618eb01d3584fb88722db22f22b5",
+  "brfss_income_nr.py": "a5e3aaea253c389808c06e564ebba23aeae2826d04023c33d1a8b156e4873038",
+  "brfss_report.py": "58fcdba7cc2cadee72701bffc5c930df58c6e13a47e0dd6e79b2cea5404e678e",
+  "brfss_checks.py": "69364e59a7057f2bd75ef2b1130a5a38b34a046c22d6787f64cc47ef63db2250",
+  "brfss_sample.py": "60ec15bc573445903dc76f482890fa1c1768dcb195fa82ac7b420e0b17801830",
+  "brfss_tables.py": "433a0b7a0bc5624ce8668cab8f8ade591a84449d943d660ace1a78d8c34e94f9",
+  "codebook_counts.json": "450bf6c3f1d66b684b389289b1629e24827d0ea099a4bf8d3a24c9e4d7d53636",
+  "brfss_final_2015_2023.ipynb": "2acefa862c4b5d385bf153972a0284805b434158fdd1b5fa26df2d1cc5b57f26"
+ },
+ "data_2023": "not opened before this lock"
+}
