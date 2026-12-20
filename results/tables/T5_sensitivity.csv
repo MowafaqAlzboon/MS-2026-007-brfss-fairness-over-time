@@ -1,0 +1,61 @@
+attribute,analysis,method,metric,first effect,first effect low,first effect high,second effect,second effect low,second effect high,change,change low,change high,verdict (sampling interval only)
+Income,Borderline diabetes excluded,Exponentiated gradient,TPR,15.21,13.13,17.51,13.37,12.01,14.84,-1.84,-4.98,0.76,inconclusive
+Income,Borderline diabetes excluded,Exponentiated gradient,FPR,13.60,13.14,14.10,14.53,13.92,15.16,0.93,0.11,1.68,persisted
+Income,Borderline diabetes excluded,Reweighing,TPR,3.99,3.02,5.12,3.64,2.83,4.47,-0.35,-1.66,0.90,inconclusive
+Income,Borderline diabetes excluded,Reweighing,FPR,2.80,2.57,3.06,3.31,3.01,3.69,0.51,0.11,0.93,persisted
+Income,All jurisdictions,Exponentiated gradient,TPR,14.66,12.70,16.82,13.17,11.65,14.84,-1.49,-4.31,1.07,inconclusive
+Income,All jurisdictions,Exponentiated gradient,FPR,14.48,14.00,14.96,15.10,14.55,15.71,0.62,-0.18,1.39,persisted
+Income,All jurisdictions,Reweighing,TPR,4.37,3.29,5.51,3.60,3.03,4.26,-0.77,-2.08,0.56,inconclusive
+Income,All jurisdictions,Reweighing,FPR,3.47,3.13,3.77,3.61,3.31,3.92,0.14,-0.27,0.60,persisted
+Income,Weighted income thirds,Exponentiated gradient,TPR,14.88,13.05,16.80,14.48,12.83,16.25,-0.40,-2.78,1.98,persisted
+Income,Weighted income thirds,Exponentiated gradient,FPR,13.45,13.01,13.93,14.55,14.03,15.08,1.09,0.40,1.77,persisted
+Income,Weighted income thirds,Reweighing,TPR,5.00,3.90,6.21,4.45,3.78,5.24,-0.54,-1.87,0.64,inconclusive
+Income,Weighted income thirds,Reweighing,FPR,3.35,3.10,3.63,3.42,3.22,3.65,0.07,-0.28,0.42,persisted
+Income,Income and sex as predictors,Exponentiated gradient,TPR,13.52,11.80,15.49,11.17,10.06,12.35,-2.35,-4.76,0.03,inconclusive
+Income,Income and sex as predictors,Exponentiated gradient,FPR,9.39,9.02,9.74,10.36,10.01,10.75,0.97,0.48,1.52,persisted
+Income,Income and sex as predictors,Reweighing,TPR,18.25,16.50,20.07,16.30,14.93,17.61,-1.95,-4.47,0.24,persisted
+Income,Income and sex as predictors,Reweighing,FPR,14.03,13.62,14.48,15.59,15.09,16.13,1.56,0.92,2.30,persisted
+Income,With high cholesterol,Exponentiated gradient,TPR,13.56,11.76,15.34,13.08,11.61,14.41,-0.47,-2.82,1.76,persisted
+Income,With high cholesterol,Exponentiated gradient,FPR,11.96,11.53,12.36,13.57,13.08,14.11,1.61,0.94,2.33,persisted
+Income,With high cholesterol,Reweighing,TPR,5.34,4.29,6.48,5.04,4.19,5.88,-0.29,-1.63,1.01,inconclusive
+Income,With high cholesterol,Reweighing,FPR,3.31,3.04,3.61,4.03,3.77,4.33,0.72,0.32,1.13,persisted
+Income,"Without general health, walking difficulty, heart disease and stroke",Exponentiated gradient,TPR,7.74,6.60,9.13,6.37,5.50,7.37,-1.36,-3.02,0.10,inconclusive
+Income,"Without general health, walking difficulty, heart disease and stroke",Exponentiated gradient,FPR,6.65,6.27,7.05,6.22,5.86,6.60,-0.43,-0.96,0.09,persisted
+Income,"Without general health, walking difficulty, heart disease and stroke",Reweighing,TPR,4.40,3.50,5.47,3.58,3.08,4.07,-0.82,-2.05,0.21,inconclusive
+Income,"Without general health, walking difficulty, heart disease and stroke",Reweighing,FPR,3.54,3.28,3.83,3.64,3.42,3.91,0.10,-0.29,0.47,persisted
+Income,Without survey weights,Exponentiated gradient,TPR,19.94,18.71,20.74,19.04,18.16,19.79,-0.90,-2.06,0.44,persisted
+Income,Without survey weights,Exponentiated gradient,FPR,21.37,21.06,21.68,21.76,21.38,22.13,0.39,-0.10,0.85,persisted
+Income,Without survey weights,Reweighing,TPR,7.16,6.56,7.75,6.56,6.15,6.98,-0.61,-1.32,0.15,persisted
+Income,Without survey weights,Reweighing,FPR,5.51,5.32,5.71,5.83,5.64,6.03,0.31,0.06,0.58,persisted
+Income,Logistic regression,Exponentiated gradient,TPR,14.33,12.50,16.31,13.12,11.86,14.49,-1.21,-3.38,1.09,persisted
+Income,Logistic regression,Exponentiated gradient,FPR,12.94,12.48,13.38,13.70,13.15,14.38,0.76,0.10,1.54,persisted
+Income,Logistic regression,Reweighing,TPR,4.89,4.03,5.92,4.44,3.71,5.30,-0.45,-1.79,0.81,inconclusive
+Income,Logistic regression,Reweighing,FPR,3.38,3.10,3.66,3.71,3.37,4.09,0.33,-0.12,0.78,persisted
+Sex,Borderline diabetes excluded,Exponentiated gradient,TPR,0.50,-0.05,1.00,0.12,-0.81,0.88,-0.38,-1.54,0.59,inconclusive
+Sex,Borderline diabetes excluded,Exponentiated gradient,FPR,0.19,-0.25,0.29,-0.17,-0.25,0.19,-0.35,-0.48,0.23,inconclusive
+Sex,Borderline diabetes excluded,Reweighing,TPR,0.01,-0.51,0.50,-0.10,-0.27,0.20,-0.11,-0.58,0.52,inconclusive
+Sex,Borderline diabetes excluded,Reweighing,FPR,-0.10,-0.23,0.13,0.06,-0.12,0.15,0.17,-0.17,0.31,inconclusive
+Sex,All jurisdictions,Exponentiated gradient,TPR,1.11,0.37,1.75,0.41,-0.54,0.65,-0.70,-1.87,-0.05,attenuated
+Sex,All jurisdictions,Exponentiated gradient,FPR,0.23,-0.21,0.38,-0.06,-0.27,0.27,-0.29,-0.55,0.22,inconclusive
+Sex,All jurisdictions,Reweighing,TPR,0.28,-0.08,0.67,-0.20,-0.35,0.29,-0.48,-0.88,0.13,inconclusive
+Sex,All jurisdictions,Reweighing,FPR,-0.02,-0.15,0.13,-0.07,-0.12,0.12,-0.05,-0.20,0.19,inconclusive
+Sex,Income and sex as predictors,Exponentiated gradient,TPR,0.13,-0.39,0.63,0.26,-0.03,0.55,0.14,-0.52,0.67,inconclusive
+Sex,Income and sex as predictors,Exponentiated gradient,FPR,0.10,-0.05,0.24,0.15,0.04,0.23,0.05,-0.11,0.23,inconclusive
+Sex,Income and sex as predictors,Reweighing,TPR,1.41,-1.31,1.80,1.51,1.26,1.75,0.09,-0.31,2.80,persisted
+Sex,Income and sex as predictors,Reweighing,FPR,1.16,1.04,1.30,1.33,1.26,1.43,0.17,0.02,0.33,persisted
+Sex,With high cholesterol,Exponentiated gradient,TPR,1.10,0.38,1.68,0.28,-0.95,0.99,-0.81,-2.39,0.16,inconclusive
+Sex,With high cholesterol,Exponentiated gradient,FPR,0.53,-0.31,0.66,0.12,-0.48,0.51,-0.41,-0.99,0.64,inconclusive
+Sex,With high cholesterol,Reweighing,TPR,0.02,-0.44,0.47,0.01,-0.18,0.19,-0.01,-0.53,0.47,inconclusive
+Sex,With high cholesterol,Reweighing,FPR,-0.13,-0.27,0.01,-0.05,-0.12,0.08,0.08,-0.08,0.28,inconclusive
+Sex,"Without general health, walking difficulty, heart disease and stroke",Exponentiated gradient,TPR,-0.20,-0.65,0.62,0.11,-0.14,0.36,0.31,-0.59,0.80,inconclusive
+Sex,"Without general health, walking difficulty, heart disease and stroke",Exponentiated gradient,FPR,0.27,-0.26,0.40,0.17,0.10,0.25,-0.10,-0.23,0.47,inconclusive
+Sex,"Without general health, walking difficulty, heart disease and stroke",Reweighing,TPR,-0.42,-0.71,0.71,0.18,-0.08,0.36,0.60,-0.55,0.91,inconclusive
+Sex,"Without general health, walking difficulty, heart disease and stroke",Reweighing,FPR,0.12,-0.09,0.23,0.17,0.12,0.23,0.05,-0.06,0.28,inconclusive
+Sex,Without survey weights,Exponentiated gradient,TPR,1.66,1.40,1.92,0.70,-0.59,1.41,-0.97,-2.26,-0.19,attenuated
+Sex,Without survey weights,Exponentiated gradient,FPR,-0.26,-0.91,0.28,-1.10,-1.17,-0.52,-0.84,-1.37,-0.03,reversed
+Sex,Without survey weights,Reweighing,TPR,-0.40,-0.56,-0.25,-0.18,-0.26,-0.11,0.22,0.04,0.39,reversed
+Sex,Without survey weights,Reweighing,FPR,-0.21,-0.28,-0.14,-0.10,-0.20,0.19,0.12,-0.02,0.43,inconclusive
+Sex,Logistic regression,Exponentiated gradient,TPR,0.62,-0.14,1.11,0.16,-0.68,0.70,-0.46,-1.53,0.45,inconclusive
+Sex,Logistic regression,Exponentiated gradient,FPR,0.38,-0.41,0.49,-0.21,-0.47,0.44,-0.58,-0.87,0.72,inconclusive
+Sex,Logistic regression,Reweighing,TPR,-0.16,-0.28,-0.04,-0.07,-0.13,0.12,0.09,-0.04,0.33,inconclusive
+Sex,Logistic regression,Reweighing,FPR,-0.06,-0.09,0.06,-0.06,-0.09,0.08,-0.00,-0.11,0.15,inconclusive

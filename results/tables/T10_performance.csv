@@ -1,0 +1,241 @@
+attribute,method,sample,group,measure,estimate,95 percent CI low,95 percent CI high
+Income,No mitigation,2015,All,AUROC,0.851,0.847,0.854
+Income,No mitigation,2015,All,Brier score,0.0765,0.0753,0.0775
+Income,No mitigation,2015,All,Calibration intercept,-0.02,-0.05,0.02
+Income,No mitigation,2015,All,Calibration slope,0.98,0.96,1.00
+Income,No mitigation,2015,All,PPV (%),27.9,27.4,28.4
+Income,No mitigation,2015,"Below $25,000",AUROC,0.833,0.826,0.839
+Income,No mitigation,2015,"Below $25,000",Brier score,0.1033,0.1007,0.1058
+Income,No mitigation,2015,"Below $25,000",Calibration intercept,0.02,-0.04,0.07
+Income,No mitigation,2015,"Below $25,000",Calibration slope,0.92,0.88,0.95
+Income,No mitigation,2015,"Below $25,000",PPV (%),32.4,31.6,33.2
+Income,No mitigation,2015,"$25,000 to $74,999",AUROC,0.848,0.843,0.853
+Income,No mitigation,2015,"$25,000 to $74,999",Brier score,0.0768,0.0750,0.0789
+Income,No mitigation,2015,"$25,000 to $74,999",Calibration intercept,-0.03,-0.07,0.02
+Income,No mitigation,2015,"$25,000 to $74,999",Calibration slope,1.00,0.97,1.03
+Income,No mitigation,2015,"$25,000 to $74,999",PPV (%),27.0,26.4,27.7
+Income,No mitigation,2015,"$75,000 or more",AUROC,0.846,0.836,0.855
+Income,No mitigation,2015,"$75,000 or more",Brier score,0.0533,0.0513,0.0553
+Income,No mitigation,2015,"$75,000 or more",Calibration intercept,-0.07,-0.17,0.04
+Income,No mitigation,2015,"$75,000 or more",Calibration slope,0.99,0.94,1.03
+Income,No mitigation,2015,"$75,000 or more",PPV (%),22.5,21.4,23.7
+Income,No mitigation,2015,Not reported,AUROC,0.854,0.846,0.861
+Income,No mitigation,2015,Not reported,Brier score,0.0744,0.0721,0.0767
+Income,No mitigation,2015,Not reported,Calibration intercept,-0.07,-0.14,0.01
+Income,No mitigation,2015,Not reported,Calibration slope,1.00,0.96,1.04
+Income,No mitigation,2015,Not reported,PPV (%),26.8,25.9,27.8
+Income,Reweighing,2015,All,AUROC,0.849,0.845,0.852
+Income,Reweighing,2015,All,Brier score,0.0768,0.0757,0.0779
+Income,Reweighing,2015,All,Calibration intercept,0.03,-0.01,0.06
+Income,Reweighing,2015,All,Calibration slope,1.01,0.99,1.03
+Income,Reweighing,2015,All,PPV (%),27.6,27.2,28.1
+Income,Reweighing,2015,"Below $25,000",AUROC,0.832,0.825,0.837
+Income,Reweighing,2015,"Below $25,000",Brier score,0.1041,0.1012,0.1066
+Income,Reweighing,2015,"Below $25,000",Calibration intercept,0.13,0.07,0.18
+Income,Reweighing,2015,"Below $25,000",Calibration slope,0.94,0.90,0.97
+Income,Reweighing,2015,"Below $25,000",PPV (%),33.0,32.2,33.9
+Income,Reweighing,2015,"$25,000 to $74,999",AUROC,0.847,0.842,0.852
+Income,Reweighing,2015,"$25,000 to $74,999",Brier score,0.0769,0.0751,0.0790
+Income,Reweighing,2015,"$25,000 to $74,999",Calibration intercept,-0.01,-0.06,0.04
+Income,Reweighing,2015,"$25,000 to $74,999",Calibration slope,1.02,0.99,1.05
+Income,Reweighing,2015,"$25,000 to $74,999",PPV (%),26.6,26.0,27.3
+Income,Reweighing,2015,"$75,000 or more",AUROC,0.845,0.836,0.854
+Income,Reweighing,2015,"$75,000 or more",Brier score,0.0536,0.0518,0.0555
+Income,Reweighing,2015,"$75,000 or more",Calibration intercept,-0.16,-0.26,-0.06
+Income,Reweighing,2015,"$75,000 or more",Calibration slope,1.02,0.96,1.07
+Income,Reweighing,2015,"$75,000 or more",PPV (%),21.5,20.5,22.5
+Income,Reweighing,2015,Not reported,AUROC,0.851,0.844,0.859
+Income,Reweighing,2015,Not reported,Brier score,0.0747,0.0724,0.0771
+Income,Reweighing,2015,Not reported,Calibration intercept,0.00,-0.07,0.08
+Income,Reweighing,2015,Not reported,Calibration slope,1.02,0.98,1.07
+Income,Reweighing,2015,Not reported,PPV (%),26.7,25.8,27.6
+Income,Exponentiated gradient,2015,All,AUROC,0.836,0.832,0.839
+Income,Exponentiated gradient,2015,All,Brier score,0.0788,0.0777,0.0800
+Income,Exponentiated gradient,2015,All,Calibration intercept,0.06,0.02,0.09
+Income,Exponentiated gradient,2015,All,Calibration slope,1.01,0.99,1.03
+Income,Exponentiated gradient,2015,All,PPV (%),25.7,25.3,26.1
+Income,Exponentiated gradient,2015,"Below $25,000",AUROC,0.828,0.821,0.834
+Income,Exponentiated gradient,2015,"Below $25,000",Brier score,0.1067,0.1037,0.1094
+Income,Exponentiated gradient,2015,"Below $25,000",Calibration intercept,0.34,0.27,0.40
+Income,Exponentiated gradient,2015,"Below $25,000",Calibration slope,0.95,0.91,0.98
+Income,Exponentiated gradient,2015,"Below $25,000",PPV (%),33.9,33.1,34.8
+Income,Exponentiated gradient,2015,"$25,000 to $74,999",AUROC,0.837,0.832,0.842
+Income,Exponentiated gradient,2015,"$25,000 to $74,999",Brier score,0.0783,0.0763,0.0803
+Income,Exponentiated gradient,2015,"$25,000 to $74,999",Calibration intercept,0.05,0.00,0.10
+Income,Exponentiated gradient,2015,"$25,000 to $74,999",Calibration slope,1.03,1.00,1.06
+Income,Exponentiated gradient,2015,"$25,000 to $74,999",PPV (%),25.1,24.5,25.8
+Income,Exponentiated gradient,2015,"$75,000 or more",AUROC,0.831,0.821,0.840
+Income,Exponentiated gradient,2015,"$75,000 or more",Brier score,0.0562,0.0543,0.0580
+Income,Exponentiated gradient,2015,"$75,000 or more",Calibration intercept,-0.40,-0.50,-0.31
+Income,Exponentiated gradient,2015,"$75,000 or more",Calibration slope,1.01,0.95,1.06
+Income,Exponentiated gradient,2015,"$75,000 or more",PPV (%),17.3,16.6,18.2
+Income,Exponentiated gradient,2015,Not reported,AUROC,0.842,0.834,0.849
+Income,Exponentiated gradient,2015,Not reported,Brier score,0.0762,0.0739,0.0785
+Income,Exponentiated gradient,2015,Not reported,Calibration intercept,0.12,0.05,0.21
+Income,Exponentiated gradient,2015,Not reported,Calibration slope,1.02,0.98,1.07
+Income,Exponentiated gradient,2015,Not reported,PPV (%),25.7,24.8,26.6
+Income,No mitigation,2023,All,AUROC,0.830,0.825,0.834
+Income,No mitigation,2023,All,Brier score,0.0879,0.0865,0.0893
+Income,No mitigation,2023,All,Calibration intercept,-0.01,-0.05,0.02
+Income,No mitigation,2023,All,Calibration slope,0.93,0.90,0.95
+Income,No mitigation,2023,All,PPV (%),28.7,28.2,29.2
+Income,No mitigation,2023,"Below $25,000",AUROC,0.815,0.806,0.823
+Income,No mitigation,2023,"Below $25,000",Brier score,0.1234,0.1194,0.1270
+Income,No mitigation,2023,"Below $25,000",Calibration intercept,0.09,0.01,0.16
+Income,No mitigation,2023,"Below $25,000",Calibration slope,0.90,0.86,0.94
+Income,No mitigation,2023,"Below $25,000",PPV (%),34.8,33.7,35.9
+Income,No mitigation,2023,"$25,000 to $74,999",AUROC,0.822,0.814,0.828
+Income,No mitigation,2023,"$25,000 to $74,999",Brier score,0.0979,0.0953,0.1004
+Income,No mitigation,2023,"$25,000 to $74,999",Calibration intercept,0.00,-0.06,0.06
+Income,No mitigation,2023,"$25,000 to $74,999",Calibration slope,0.91,0.87,0.94
+Income,No mitigation,2023,"$25,000 to $74,999",PPV (%),29.9,29.0,30.6
+Income,No mitigation,2023,"$75,000 or more",AUROC,0.822,0.806,0.834
+Income,No mitigation,2023,"$75,000 or more",Brier score,0.0665,0.0643,0.0691
+Income,No mitigation,2023,"$75,000 or more",Calibration intercept,-0.15,-0.27,-0.06
+Income,No mitigation,2023,"$75,000 or more",Calibration slope,0.92,0.84,0.97
+Income,No mitigation,2023,"$75,000 or more",PPV (%),23.3,22.4,24.1
+Income,No mitigation,2023,Not reported,AUROC,0.831,0.822,0.838
+Income,No mitigation,2023,Not reported,Brier score,0.0875,0.0850,0.0903
+Income,No mitigation,2023,Not reported,Calibration intercept,-0.03,-0.10,0.05
+Income,No mitigation,2023,Not reported,Calibration slope,0.93,0.89,0.97
+Income,No mitigation,2023,Not reported,PPV (%),28.5,27.5,29.5
+Income,Reweighing,2023,All,AUROC,0.827,0.822,0.832
+Income,Reweighing,2023,All,Brier score,0.0884,0.0870,0.0898
+Income,Reweighing,2023,All,Calibration intercept,-0.00,-0.04,0.03
+Income,Reweighing,2023,All,Calibration slope,0.95,0.93,0.98
+Income,Reweighing,2023,All,PPV (%),28.2,27.7,28.6
+Income,Reweighing,2023,"Below $25,000",AUROC,0.813,0.804,0.821
+Income,Reweighing,2023,"Below $25,000",Brier score,0.1248,0.1205,0.1286
+Income,Reweighing,2023,"Below $25,000",Calibration intercept,0.18,0.11,0.26
+Income,Reweighing,2023,"Below $25,000",Calibration slope,0.92,0.87,0.96
+Income,Reweighing,2023,"Below $25,000",PPV (%),35.2,34.1,36.4
+Income,Reweighing,2023,"$25,000 to $74,999",AUROC,0.820,0.813,0.826
+Income,Reweighing,2023,"$25,000 to $74,999",Brier score,0.0981,0.0955,0.1006
+Income,Reweighing,2023,"$25,000 to $74,999",Calibration intercept,0.02,-0.05,0.07
+Income,Reweighing,2023,"$25,000 to $74,999",Calibration slope,0.93,0.89,0.96
+Income,Reweighing,2023,"$25,000 to $74,999",PPV (%),29.6,28.7,30.3
+Income,Reweighing,2023,"$75,000 or more",AUROC,0.822,0.805,0.834
+Income,Reweighing,2023,"$75,000 or more",Brier score,0.0668,0.0646,0.0693
+Income,Reweighing,2023,"$75,000 or more",Calibration intercept,-0.24,-0.36,-0.14
+Income,Reweighing,2023,"$75,000 or more",Calibration slope,0.94,0.86,1.00
+Income,Reweighing,2023,"$75,000 or more",PPV (%),22.2,21.4,23.1
+Income,Reweighing,2023,Not reported,AUROC,0.828,0.819,0.836
+Income,Reweighing,2023,Not reported,Brier score,0.0880,0.0855,0.0907
+Income,Reweighing,2023,Not reported,Calibration intercept,0.00,-0.07,0.09
+Income,Reweighing,2023,Not reported,Calibration slope,0.95,0.91,1.00
+Income,Reweighing,2023,Not reported,PPV (%),28.2,27.2,29.2
+Income,Exponentiated gradient,2023,All,AUROC,0.812,0.807,0.816
+Income,Exponentiated gradient,2023,All,Brier score,0.0911,0.0897,0.0925
+Income,Exponentiated gradient,2023,All,Calibration intercept,-0.03,-0.07,0.01
+Income,Exponentiated gradient,2023,All,Calibration slope,0.93,0.90,0.96
+Income,Exponentiated gradient,2023,All,PPV (%),25.9,25.4,26.3
+Income,Exponentiated gradient,2023,"Below $25,000",AUROC,0.807,0.798,0.815
+Income,Exponentiated gradient,2023,"Below $25,000",Brier score,0.1292,0.1246,0.1335
+Income,Exponentiated gradient,2023,"Below $25,000",Calibration intercept,0.39,0.30,0.47
+Income,Exponentiated gradient,2023,"Below $25,000",Calibration slope,0.92,0.87,0.96
+Income,Exponentiated gradient,2023,"Below $25,000",PPV (%),35.9,34.7,37.1
+Income,Exponentiated gradient,2023,"$25,000 to $74,999",AUROC,0.811,0.804,0.817
+Income,Exponentiated gradient,2023,"$25,000 to $74,999",Brier score,0.1002,0.0975,0.1029
+Income,Exponentiated gradient,2023,"$25,000 to $74,999",Calibration intercept,0.08,0.02,0.14
+Income,Exponentiated gradient,2023,"$25,000 to $74,999",Calibration slope,0.92,0.88,0.95
+Income,Exponentiated gradient,2023,"$25,000 to $74,999",PPV (%),28.6,27.7,29.3
+Income,Exponentiated gradient,2023,"$75,000 or more",AUROC,0.808,0.791,0.821
+Income,Exponentiated gradient,2023,"$75,000 or more",Brier score,0.0696,0.0674,0.0720
+Income,Exponentiated gradient,2023,"$75,000 or more",Calibration intercept,-0.45,-0.58,-0.35
+Income,Exponentiated gradient,2023,"$75,000 or more",Calibration slope,0.93,0.84,1.01
+Income,Exponentiated gradient,2023,"$75,000 or more",PPV (%),18.5,17.8,19.2
+Income,Exponentiated gradient,2023,Not reported,AUROC,0.816,0.807,0.824
+Income,Exponentiated gradient,2023,Not reported,Brier score,0.0903,0.0878,0.0932
+Income,Exponentiated gradient,2023,Not reported,Calibration intercept,0.05,-0.03,0.14
+Income,Exponentiated gradient,2023,Not reported,Calibration slope,0.93,0.88,0.98
+Income,Exponentiated gradient,2023,Not reported,PPV (%),26.6,25.7,27.6
+Sex,No mitigation,2015,All,AUROC,0.851,0.848,0.854
+Sex,No mitigation,2015,All,Brier score,0.0764,0.0753,0.0775
+Sex,No mitigation,2015,All,Calibration intercept,-0.02,-0.05,0.02
+Sex,No mitigation,2015,All,Calibration slope,0.98,0.96,1.00
+Sex,No mitigation,2015,All,PPV (%),28.0,27.5,28.4
+Sex,No mitigation,2015,Men,AUROC,0.849,0.844,0.853
+Sex,No mitigation,2015,Men,Brier score,0.0787,0.0769,0.0802
+Sex,No mitigation,2015,Men,Calibration intercept,0.02,-0.03,0.07
+Sex,No mitigation,2015,Men,Calibration slope,0.97,0.95,1.00
+Sex,No mitigation,2015,Men,PPV (%),28.6,28.0,29.3
+Sex,No mitigation,2015,Women,AUROC,0.854,0.849,0.858
+Sex,No mitigation,2015,Women,Brier score,0.0742,0.0729,0.0758
+Sex,No mitigation,2015,Women,Calibration intercept,-0.05,-0.09,-0.01
+Sex,No mitigation,2015,Women,Calibration slope,1.00,0.97,1.02
+Sex,No mitigation,2015,Women,PPV (%),27.4,26.7,28.1
+Sex,Reweighing,2015,All,AUROC,0.851,0.848,0.854
+Sex,Reweighing,2015,All,Brier score,0.0764,0.0753,0.0775
+Sex,Reweighing,2015,All,Calibration intercept,-0.02,-0.05,0.02
+Sex,Reweighing,2015,All,Calibration slope,0.98,0.96,1.00
+Sex,Reweighing,2015,All,PPV (%),27.9,27.4,28.4
+Sex,Reweighing,2015,Men,AUROC,0.849,0.844,0.854
+Sex,Reweighing,2015,Men,Brier score,0.0786,0.0768,0.0801
+Sex,Reweighing,2015,Men,Calibration intercept,0.03,-0.02,0.08
+Sex,Reweighing,2015,Men,Calibration slope,0.97,0.95,1.00
+Sex,Reweighing,2015,Men,PPV (%),28.6,27.9,29.2
+Sex,Reweighing,2015,Women,AUROC,0.853,0.848,0.858
+Sex,Reweighing,2015,Women,Brier score,0.0743,0.0729,0.0759
+Sex,Reweighing,2015,Women,Calibration intercept,-0.06,-0.10,-0.01
+Sex,Reweighing,2015,Women,Calibration slope,0.99,0.97,1.02
+Sex,Reweighing,2015,Women,PPV (%),27.2,26.6,27.9
+Sex,Exponentiated gradient,2015,All,AUROC,0.851,0.848,0.854
+Sex,Exponentiated gradient,2015,All,Brier score,0.0764,0.0753,0.0775
+Sex,Exponentiated gradient,2015,All,Calibration intercept,0.01,-0.03,0.04
+Sex,Exponentiated gradient,2015,All,Calibration slope,0.98,0.96,1.00
+Sex,Exponentiated gradient,2015,All,PPV (%),27.8,27.4,28.3
+Sex,Exponentiated gradient,2015,Men,AUROC,0.849,0.844,0.853
+Sex,Exponentiated gradient,2015,Men,Brier score,0.0787,0.0769,0.0801
+Sex,Exponentiated gradient,2015,Men,Calibration intercept,0.04,-0.01,0.09
+Sex,Exponentiated gradient,2015,Men,Calibration slope,0.97,0.95,1.00
+Sex,Exponentiated gradient,2015,Men,PPV (%),28.5,27.8,29.1
+Sex,Exponentiated gradient,2015,Women,AUROC,0.853,0.848,0.857
+Sex,Exponentiated gradient,2015,Women,Brier score,0.0742,0.0729,0.0759
+Sex,Exponentiated gradient,2015,Women,Calibration intercept,-0.02,-0.07,0.02
+Sex,Exponentiated gradient,2015,Women,Calibration slope,0.99,0.97,1.02
+Sex,Exponentiated gradient,2015,Women,PPV (%),27.2,26.6,27.9
+Sex,No mitigation,2023,All,AUROC,0.830,0.825,0.835
+Sex,No mitigation,2023,All,Brier score,0.0879,0.0865,0.0893
+Sex,No mitigation,2023,All,Calibration intercept,-0.01,-0.05,0.02
+Sex,No mitigation,2023,All,Calibration slope,0.93,0.90,0.95
+Sex,No mitigation,2023,All,PPV (%),28.8,28.3,29.2
+Sex,No mitigation,2023,Men,AUROC,0.831,0.825,0.836
+Sex,No mitigation,2023,Men,Brier score,0.0903,0.0883,0.0923
+Sex,No mitigation,2023,Men,Calibration intercept,0.04,-0.00,0.09
+Sex,No mitigation,2023,Men,Calibration slope,0.93,0.90,0.96
+Sex,No mitigation,2023,Men,PPV (%),29.5,28.9,30.2
+Sex,No mitigation,2023,Women,AUROC,0.829,0.820,0.837
+Sex,No mitigation,2023,Women,Brier score,0.0857,0.0838,0.0877
+Sex,No mitigation,2023,Women,Calibration intercept,-0.07,-0.13,-0.00
+Sex,No mitigation,2023,Women,Calibration slope,0.93,0.88,0.97
+Sex,No mitigation,2023,Women,PPV (%),28.0,27.3,28.6
+Sex,Reweighing,2023,All,AUROC,0.830,0.825,0.834
+Sex,Reweighing,2023,All,Brier score,0.0879,0.0865,0.0893
+Sex,Reweighing,2023,All,Calibration intercept,-0.01,-0.05,0.02
+Sex,Reweighing,2023,All,Calibration slope,0.93,0.90,0.95
+Sex,Reweighing,2023,All,PPV (%),28.7,28.2,29.2
+Sex,Reweighing,2023,Men,AUROC,0.831,0.825,0.836
+Sex,Reweighing,2023,Men,Brier score,0.0903,0.0883,0.0923
+Sex,Reweighing,2023,Men,Calibration intercept,0.04,-0.00,0.09
+Sex,Reweighing,2023,Men,Calibration slope,0.93,0.90,0.96
+Sex,Reweighing,2023,Men,PPV (%),29.5,28.9,30.1
+Sex,Reweighing,2023,Women,AUROC,0.829,0.820,0.837
+Sex,Reweighing,2023,Women,Brier score,0.0857,0.0838,0.0878
+Sex,Reweighing,2023,Women,Calibration intercept,-0.07,-0.13,-0.01
+Sex,Reweighing,2023,Women,Calibration slope,0.93,0.88,0.97
+Sex,Reweighing,2023,Women,PPV (%),28.0,27.3,28.6
+Sex,Exponentiated gradient,2023,All,AUROC,0.830,0.825,0.834
+Sex,Exponentiated gradient,2023,All,Brier score,0.0880,0.0866,0.0894
+Sex,Exponentiated gradient,2023,All,Calibration intercept,0.01,-0.03,0.05
+Sex,Exponentiated gradient,2023,All,Calibration slope,0.93,0.90,0.95
+Sex,Exponentiated gradient,2023,All,PPV (%),28.7,28.2,29.1
+Sex,Exponentiated gradient,2023,Men,AUROC,0.831,0.825,0.836
+Sex,Exponentiated gradient,2023,Men,Brier score,0.0904,0.0884,0.0924
+Sex,Exponentiated gradient,2023,Men,Calibration intercept,0.06,0.01,0.10
+Sex,Exponentiated gradient,2023,Men,Calibration slope,0.93,0.90,0.95
+Sex,Exponentiated gradient,2023,Men,PPV (%),29.5,28.8,30.1
+Sex,Exponentiated gradient,2023,Women,AUROC,0.829,0.820,0.837
+Sex,Exponentiated gradient,2023,Women,Brier score,0.0857,0.0838,0.0878
+Sex,Exponentiated gradient,2023,Women,Calibration intercept,-0.04,-0.10,0.03
+Sex,Exponentiated gradient,2023,Women,Calibration slope,0.93,0.88,0.97
+Sex,Exponentiated gradient,2023,Women,PPV (%),27.9,27.2,28.5

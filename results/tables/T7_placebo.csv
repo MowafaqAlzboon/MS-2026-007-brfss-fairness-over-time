@@ -1,0 +1,9 @@
+attribute,method,metric,mean change,SD,2.5 percent,97.5 percent
+Income,Reweighing,TPR,0.04,1.11,-2.19,2.15
+Income,Reweighing,FPR,-0.01,0.27,-0.52,0.55
+Income,Exponentiated gradient,TPR,0.03,2.30,-4.47,4.50
+Income,Exponentiated gradient,FPR,0.01,0.48,-0.98,0.89
+Sex,Reweighing,TPR,0.02,0.53,-1.01,1.08
+Sex,Reweighing,FPR,-0.01,0.14,-0.25,0.25
+Sex,Exponentiated gradient,TPR,0.02,0.57,-1.05,1.12
+Sex,Exponentiated gradient,FPR,-0.00,0.16,-0.28,0.27

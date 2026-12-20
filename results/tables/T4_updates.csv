@@ -1,0 +1,147 @@
+attribute,update,metric,measure,estimate,95 percent CI low,95 percent CI high
+Income,No update,TPR,Gap,2.92,-0.89,6.63
+Income,No update,TPR,Overall rate,79.37,77.04,80.82
+Income,No update,TPR,Gap reduction against no update,0.00,0.00,0.00
+Income,No update,TPR,Gap removed against no mitigation,13.56,10.91,16.24
+Income,No update,TPR,"Below $25,000",81.13,78.33,83.34
+Income,No update,TPR,"$25,000 to $74,999",79.39,76.69,81.83
+Income,No update,TPR,"$75,000 or more",78.22,74.46,81.14
+Income,No update,TPR,Not reported,79.02,75.36,81.16
+Income,No update,FPR,Gap,2.30,0.79,4.91
+Income,No update,FPR,Overall rate,31.87,30.36,33.56
+Income,No update,FPR,Gap reduction against no update,0.00,0.00,0.00
+Income,No update,FPR,Gap removed against no mitigation,14.30,12.03,15.42
+Income,No update,FPR,"Below $25,000",34.51,33.27,36.76
+Income,No update,FPR,"$25,000 to $74,999",31.90,30.72,33.90
+Income,No update,FPR,"$75,000 or more",32.21,29.93,34.10
+Income,No update,FPR,Not reported,29.86,28.03,31.68
+Income,No update,,Brier score,0.0904,0.0885,0.0928
+Income,Group thresholds,TPR,Gap,0.02,-4.93,5.22
+Income,Group thresholds,TPR,Overall rate,78.49,76.82,79.79
+Income,Group thresholds,TPR,Gap reduction against no update,2.90,-3.30,4.47
+Income,Group thresholds,TPR,Gap removed against no mitigation,16.46,8.34,18.31
+Income,Group thresholds,TPR,"Below $25,000",78.54,75.09,81.56
+Income,Group thresholds,TPR,"$25,000 to $74,999",78.12,75.11,80.40
+Income,Group thresholds,TPR,"$75,000 or more",78.52,74.25,82.52
+Income,Group thresholds,TPR,Not reported,79.02,75.36,81.16
+Income,Group thresholds,FPR,Gap,-0.49,-3.77,3.84
+Income,Group thresholds,FPR,Overall rate,31.41,30.36,32.86
+Income,Group thresholds,FPR,Gap reduction against no update,1.80,-1.97,3.84
+Income,Group thresholds,FPR,Gap removed against no mitigation,16.10,11.67,17.40
+Income,Group thresholds,FPR,"Below $25,000",32.08,29.97,35.75
+Income,Group thresholds,FPR,"$25,000 to $74,999",30.89,29.48,32.99
+Income,Group thresholds,FPR,"$75,000 or more",32.58,29.96,34.92
+Income,Group thresholds,FPR,Not reported,29.86,28.03,31.68
+Income,One overall threshold set again (descriptive),TPR,Gap,2.90,-0.97,6.80
+Income,One overall threshold set again (descriptive),TPR,Overall rate,78.96,76.96,80.43
+Income,One overall threshold set again (descriptive),TPR,Gap reduction against no update,0.02,-0.70,0.50
+Income,One overall threshold set again (descriptive),TPR,Gap removed against no mitigation,13.58,10.55,16.00
+Income,One overall threshold set again (descriptive),TPR,"Below $25,000",80.80,77.70,82.96
+Income,One overall threshold set again (descriptive),TPR,"$25,000 to $74,999",79.05,76.21,80.90
+Income,One overall threshold set again (descriptive),TPR,"$75,000 or more",77.90,73.87,80.73
+Income,One overall threshold set again (descriptive),TPR,Not reported,78.34,75.27,80.61
+Income,One overall threshold set again (descriptive),FPR,Gap,2.37,0.93,5.05
+Income,One overall threshold set again (descriptive),FPR,Overall rate,31.40,30.16,32.73
+Income,One overall threshold set again (descriptive),FPR,Gap reduction against no update,-0.07,-0.64,0.45
+Income,One overall threshold set again (descriptive),FPR,Gap removed against no mitigation,14.23,11.69,15.29
+Income,One overall threshold set again (descriptive),FPR,"Below $25,000",34.06,32.97,35.99
+Income,One overall threshold set again (descriptive),FPR,"$25,000 to $74,999",31.50,30.45,33.13
+Income,One overall threshold set again (descriptive),FPR,"$75,000 or more",31.69,29.33,33.02
+Income,One overall threshold set again (descriptive),FPR,Not reported,29.37,28.03,31.05
+Income,Reweighting without 2023 outcomes,TPR,Gap,2.46,-1.09,7.69
+Income,Reweighting without 2023 outcomes,TPR,Overall rate,75.22,73.17,77.19
+Income,Reweighting without 2023 outcomes,TPR,Gap reduction against no update,0.46,-1.78,1.65
+Income,Reweighting without 2023 outcomes,TPR,Gap removed against no mitigation,14.02,10.52,15.98
+Income,Reweighting without 2023 outcomes,TPR,"Below $25,000",77.34,74.36,80.16
+Income,Reweighting without 2023 outcomes,TPR,"$25,000 to $74,999",75.57,72.43,78.05
+Income,Reweighting without 2023 outcomes,TPR,"$75,000 or more",74.89,70.05,77.31
+Income,Reweighting without 2023 outcomes,TPR,Not reported,73.15,69.59,76.24
+Income,Reweighting without 2023 outcomes,FPR,Gap,2.82,1.41,5.18
+Income,Reweighting without 2023 outcomes,FPR,Overall rate,28.28,27.07,29.60
+Income,Reweighting without 2023 outcomes,FPR,Gap reduction against no update,-0.52,-2.02,1.38
+Income,Reweighting without 2023 outcomes,FPR,Gap removed against no mitigation,13.78,11.58,15.15
+Income,Reweighting without 2023 outcomes,FPR,"Below $25,000",30.72,29.46,32.89
+Income,Reweighting without 2023 outcomes,FPR,"$25,000 to $74,999",29.22,27.97,30.68
+Income,Reweighting without 2023 outcomes,FPR,"$75,000 or more",27.91,26.25,29.44
+Income,Reweighting without 2023 outcomes,FPR,Not reported,26.29,24.71,28.08
+Income,Reweighting without 2023 outcomes,,Brier score,0.0908,0.0889,0.0933
+Income,Full refit,TPR,Gap,3.90,-0.18,8.26
+Income,Full refit,TPR,Overall rate,79.07,76.81,80.90
+Income,Full refit,TPR,Gap reduction against no update,-0.98,-3.73,1.68
+Income,Full refit,TPR,Gap removed against no mitigation,12.58,9.12,15.60
+Income,Full refit,TPR,"Below $25,000",81.14,78.22,83.30
+Income,Full refit,TPR,"$25,000 to $74,999",80.34,77.51,82.84
+Income,Full refit,TPR,"$75,000 or more",77.25,73.37,80.48
+Income,Full refit,TPR,Not reported,77.15,74.32,80.13
+Income,Full refit,FPR,Gap,4.28,2.68,7.18
+Income,Full refit,FPR,Overall rate,31.18,29.46,33.68
+Income,Full refit,FPR,Gap reduction against no update,-1.98,-4.27,0.22
+Income,Full refit,FPR,Gap removed against no mitigation,12.32,9.54,13.77
+Income,Full refit,FPR,"Below $25,000",34.26,33.19,37.32
+Income,Full refit,FPR,"$25,000 to $74,999",32.69,31.15,35.27
+Income,Full refit,FPR,"$75,000 or more",29.98,27.50,32.78
+Income,Full refit,FPR,Not reported,29.39,27.63,31.69
+Income,Full refit,,Brier score,0.0898,0.0880,0.0920
+Sex,No update,TPR,Gap,-1.33,-3.88,1.30
+Sex,No update,TPR,Overall rate,77.47,75.65,79.22
+Sex,No update,TPR,Gap reduction against no update,0.00,0.00,0.00
+Sex,No update,TPR,Gap removed against no mitigation,-0.53,-1.27,1.02
+Sex,No update,TPR,Men,78.14,75.80,79.99
+Sex,No update,TPR,Women,76.80,74.53,79.15
+Sex,No update,FPR,Gap,0.02,-0.88,0.88
+Sex,No update,FPR,Overall rate,27.07,26.14,28.72
+Sex,No update,FPR,Gap reduction against no update,0.00,0.00,0.00
+Sex,No update,FPR,Gap removed against no mitigation,0.08,-0.58,0.70
+Sex,No update,FPR,Men,27.06,26.21,28.98
+Sex,No update,FPR,Women,27.08,26.02,28.74
+Sex,No update,,Brier score,0.0873,0.0859,0.0899
+Sex,Group thresholds,TPR,Gap,-1.75,-5.00,2.77
+Sex,Group thresholds,TPR,Overall rate,79.00,77.11,80.29
+Sex,Group thresholds,TPR,Gap reduction against no update,-0.42,-2.59,1.56
+Sex,Group thresholds,TPR,Gap removed against no mitigation,-0.94,-3.14,1.23
+Sex,Group thresholds,TPR,Men,79.87,77.25,81.31
+Sex,Group thresholds,TPR,Women,78.12,75.47,80.93
+Sex,Group thresholds,FPR,Gap,-0.21,-2.14,2.63
+Sex,Group thresholds,FPR,Overall rate,28.37,27.42,29.89
+Sex,Group thresholds,FPR,Gap reduction against no update,-0.19,-2.69,0.53
+Sex,Group thresholds,FPR,Gap removed against no mitigation,-0.11,-2.77,0.92
+Sex,Group thresholds,FPR,Men,28.48,26.98,30.26
+Sex,Group thresholds,FPR,Women,28.27,27.19,30.60
+Sex,One overall threshold set again (descriptive),TPR,Gap,-1.28,-3.84,1.35
+Sex,One overall threshold set again (descriptive),TPR,Overall rate,79.00,77.09,80.22
+Sex,One overall threshold set again (descriptive),TPR,Gap reduction against no update,0.06,-0.49,0.43
+Sex,One overall threshold set again (descriptive),TPR,Gap removed against no mitigation,-0.47,-1.35,1.09
+Sex,One overall threshold set again (descriptive),TPR,Men,79.64,77.38,80.98
+Sex,One overall threshold set again (descriptive),TPR,Women,78.36,75.69,80.52
+Sex,One overall threshold set again (descriptive),FPR,Gap,0.22,-0.79,1.13
+Sex,One overall threshold set again (descriptive),FPR,Overall rate,28.37,27.37,29.87
+Sex,One overall threshold set again (descriptive),FPR,Gap reduction against no update,-0.20,-0.44,0.33
+Sex,One overall threshold set again (descriptive),FPR,Gap removed against no mitigation,-0.12,-0.53,0.61
+Sex,One overall threshold set again (descriptive),FPR,Men,28.26,27.21,29.84
+Sex,One overall threshold set again (descriptive),FPR,Women,28.48,27.32,30.02
+Sex,Reweighting without 2023 outcomes,TPR,Gap,-1.22,-3.29,1.72
+Sex,Reweighting without 2023 outcomes,TPR,Overall rate,75.48,73.67,77.29
+Sex,Reweighting without 2023 outcomes,TPR,Gap reduction against no update,0.11,-0.73,1.12
+Sex,Reweighting without 2023 outcomes,TPR,Gap removed against no mitigation,-0.41,-1.14,0.90
+Sex,Reweighting without 2023 outcomes,TPR,Men,76.08,73.90,77.83
+Sex,Reweighting without 2023 outcomes,TPR,Women,74.86,72.81,77.43
+Sex,Reweighting without 2023 outcomes,FPR,Gap,-0.37,-0.90,0.97
+Sex,Reweighting without 2023 outcomes,FPR,Overall rate,25.54,24.77,27.11
+Sex,Reweighting without 2023 outcomes,FPR,Gap reduction against no update,-0.35,-0.50,0.50
+Sex,Reweighting without 2023 outcomes,FPR,Gap removed against no mitigation,-0.27,-0.59,0.63
+Sex,Reweighting without 2023 outcomes,FPR,Men,25.73,24.63,27.14
+Sex,Reweighting without 2023 outcomes,FPR,Women,25.36,24.68,27.12
+Sex,Reweighting without 2023 outcomes,,Brier score,0.0874,0.0860,0.0899
+Sex,Full refit,TPR,Gap,-0.49,-2.87,2.14
+Sex,Full refit,TPR,Overall rate,79.65,77.39,81.55
+Sex,Full refit,TPR,Gap reduction against no update,0.85,-1.61,1.85
+Sex,Full refit,TPR,Gap removed against no mitigation,0.32,-1.47,1.51
+Sex,Full refit,TPR,Men,79.89,77.59,81.70
+Sex,Full refit,TPR,Women,79.40,76.39,81.92
+Sex,Full refit,FPR,Gap,0.29,-0.47,1.59
+Sex,Full refit,FPR,Overall rate,28.92,27.65,31.51
+Sex,Full refit,FPR,Gap reduction against no update,-0.27,-1.18,0.61
+Sex,Full refit,FPR,Gap removed against no mitigation,-0.19,-0.78,0.49
+Sex,Full refit,FPR,Men,28.77,27.34,31.26
+Sex,Full refit,FPR,Women,29.06,27.78,32.04
+Sex,Full refit,,Brier score,0.0871,0.0859,0.0895

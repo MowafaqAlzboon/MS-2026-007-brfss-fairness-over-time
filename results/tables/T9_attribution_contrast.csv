@@ -1,0 +1,9 @@
+attribute,method,metric,size of the relation part minus the population part (points),95 percent CI low,95 percent CI high
+Income,Exponentiated gradient,TPR,-1.44,-1.99,1.64
+Income,Exponentiated gradient,FPR,-0.83,-1.20,-0.13
+Income,Reweighing,TPR,0.19,-0.64,1.67
+Income,Reweighing,FPR,-0.14,-0.46,0.30
+Sex,Exponentiated gradient,TPR,-0.56,-1.17,1.52
+Sex,Exponentiated gradient,FPR,0.18,-0.50,1.00
+Sex,Reweighing,TPR,-0.04,-0.44,0.69
+Sex,Reweighing,FPR,0.12,-0.12,0.33

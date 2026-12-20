@@ -1,0 +1,9 @@
+attribute,method,metric,verdict (primary),verdict (basic interval),margin 1 point,margin 3 points,p for at least 75 percent kept (one-sided),"Holm, p for at least 75 percent kept (one-sided)",p for any change (two-sided),"Holm, p for any change (two-sided)",refits
+Income,Exponentiated gradient,TPR,inconclusive,persisted,inconclusive,inconclusive,0.0249,0.0249,0.3097,0.3097,200
+Income,Exponentiated gradient,FPR,persisted,persisted,persisted,persisted,<0.0001,<0.0001,0.0351,0.0702,200
+Income,Reweighing,TPR,inconclusive,inconclusive,inconclusive,persisted,0.2680,0.2680,0.3591,0.7181,200
+Income,Reweighing,FPR,persisted,persisted,persisted,persisted,0.0002,0.0004,0.6105,0.7181,200
+Sex,Exponentiated gradient,TPR,inconclusive,inconclusive,inconclusive,persisted,0.8786,1.0000,0.2282,0.4564,200
+Sex,Exponentiated gradient,FPR,inconclusive,inconclusive,inconclusive,persisted,0.6731,1.0000,0.6501,0.6501,200
+Sex,Reweighing,TPR,inconclusive,inconclusive,persisted,persisted,0.5837,0.5837,0.9068,0.9068,200
+Sex,Reweighing,FPR,inconclusive,inconclusive,persisted,persisted,0.0854,0.1709,0.1607,0.3213,200

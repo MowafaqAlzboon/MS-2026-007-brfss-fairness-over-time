@@ -1,0 +1,13 @@
+attribute,update,metric,gap reduction against no update (points),95 percent CI low,95 percent CI high,p (two-sided),Holm-adjusted p (12 tests),margin over 75 percent of the first effect,margin 95 percent CI low,margin 95 percent CI high
+Income,Group thresholds,TPR,2.90,-3.30,4.47,0.1656,1.0000,5.30,-3.19,7.63
+Income,Group thresholds,FPR,1.80,-1.97,3.84,0.2600,1.0000,6.01,2.09,7.61
+Income,Reweighting without 2023 outcomes,TPR,0.46,-1.78,1.65,0.6176,1.0000,2.86,-1.18,4.70
+Income,Reweighting without 2023 outcomes,FPR,-0.52,-2.02,1.38,0.5325,1.0000,3.69,2.22,5.45
+Income,Full refit,TPR,-0.98,-3.73,1.68,0.4716,1.0000,1.42,-2.11,4.80
+Income,Full refit,FPR,-1.98,-4.27,0.22,0.1059,1.0000,2.23,-0.14,4.25
+Sex,Group thresholds,TPR,-0.42,-2.59,1.56,0.6964,1.0000,-1.26,-3.67,0.85
+Sex,Group thresholds,FPR,-0.19,-2.69,0.53,0.8248,1.0000,-0.18,-3.07,0.77
+Sex,Reweighting without 2023 outcomes,TPR,0.11,-0.73,1.12,0.8053,1.0000,-0.73,-1.82,0.51
+Sex,Reweighting without 2023 outcomes,FPR,-0.35,-0.50,0.50,0.1602,1.0000,-0.34,-0.90,0.70
+Sex,Full refit,TPR,0.85,-1.61,1.85,0.3376,1.0000,0.01,-2.24,0.97
+Sex,Full refit,FPR,-0.27,-1.18,0.61,0.5773,1.0000,-0.26,-1.11,0.54

@@ -1,0 +1,5 @@
+attribute,metric,analyses,largest shift of the change (points),SD of the shifts (points),SD of the change over refits (points)
+Income,TPR,8,1.04,0.62,1.42
+Income,FPR,8,1.26,0.56,0.39
+Sex,TPR,7,1.29,0.44,0.81
+Sex,FPR,7,0.63,0.27,0.47

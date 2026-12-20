@@ -1,0 +1,49 @@
+attribute,method,metric,measure,n,estimate (points),95 percent CI low,95 percent CI high
+Income,Exponentiated gradient,TPR,"Gap removed, 2015",849734,14.88,12.09,18.03
+Income,Exponentiated gradient,TPR,"Gap removed, 2023",849734,13.44,11.33,15.40
+Income,Exponentiated gradient,TPR,Change,849734,-1.44,-4.60,0.60
+Income,Exponentiated gradient,TPR,Margin over 75% of the first effect,849734,2.28,-0.35,4.14
+Income,Exponentiated gradient,TPR,Change due to the population,849734,-1.48,-2.34,-0.87
+Income,Exponentiated gradient,TPR,Change due to the outcome relation,849734,0.05,-2.96,2.19
+Income,Exponentiated gradient,FPR,"Gap removed, 2015",849734,13.45,11.12,14.24
+Income,Exponentiated gradient,FPR,"Gap removed, 2023",849734,14.28,12.01,15.32
+Income,Exponentiated gradient,FPR,Change,849734,0.83,0.16,1.66
+Income,Exponentiated gradient,FPR,Margin over 75% of the first effect,849734,4.19,3.38,4.93
+Income,Exponentiated gradient,FPR,Change due to the population,849734,0.97,0.60,1.36
+Income,Exponentiated gradient,FPR,Change due to the outcome relation,849734,-0.14,-0.79,0.57
+Income,Reweighing,TPR,"Gap removed, 2015",849734,5.00,3.24,6.88
+Income,Reweighing,TPR,"Gap removed, 2023",849734,4.19,3.14,5.65
+Income,Reweighing,TPR,Change,849734,-0.80,-2.41,1.03
+Income,Reweighing,TPR,Margin over 75% of the first effect,849734,0.45,-0.81,1.94
+Income,Reweighing,TPR,Change due to the population,849734,-0.31,-1.07,-0.03
+Income,Reweighing,TPR,Change due to the outcome relation,849734,-0.50,-2.01,1.37
+Income,Reweighing,FPR,"Gap removed, 2015",849734,3.35,2.60,4.30
+Income,Reweighing,FPR,"Gap removed, 2023",849734,3.50,2.88,4.67
+Income,Reweighing,FPR,Change,849734,0.14,-0.23,0.84
+Income,Reweighing,FPR,Margin over 75% of the first effect,849734,0.98,0.56,1.74
+Income,Reweighing,FPR,Change due to the population,849734,0.33,0.09,0.58
+Income,Reweighing,FPR,Change due to the outcome relation,849734,-0.18,-0.58,0.47
+Sex,Exponentiated gradient,TPR,"Gap removed, 2015",849734,0.42,-0.25,1.75
+Sex,Exponentiated gradient,TPR,"Gap removed, 2023",849734,-0.56,-1.16,1.12
+Sex,Exponentiated gradient,TPR,Change,849734,-0.97,-2.45,0.60
+Sex,Exponentiated gradient,TPR,Margin over 75% of the first effect,849734,-0.87,-2.13,0.67
+Sex,Exponentiated gradient,TPR,Change due to the population,849734,-0.77,-1.62,0.09
+Sex,Exponentiated gradient,TPR,Change due to the outcome relation,849734,-0.21,-1.74,0.93
+Sex,Exponentiated gradient,FPR,"Gap removed, 2015",849734,0.10,-0.32,0.73
+Sex,Exponentiated gradient,FPR,"Gap removed, 2023",849734,-0.12,-0.76,0.54
+Sex,Exponentiated gradient,FPR,Change,849734,-0.21,-1.18,0.50
+Sex,Exponentiated gradient,FPR,Margin over 75% of the first effect,849734,-0.19,-1.03,0.46
+Sex,Exponentiated gradient,FPR,Change due to the population,849734,-0.02,-0.69,0.48
+Sex,Exponentiated gradient,FPR,Change due to the outcome relation,849734,-0.19,-1.10,0.19
+Sex,Reweighing,TPR,"Gap removed, 2015",849734,-0.08,-0.67,0.57
+Sex,Reweighing,TPR,"Gap removed, 2023",849734,-0.13,-0.34,0.38
+Sex,Reweighing,TPR,Change,849734,-0.04,-0.61,0.75
+Sex,Reweighing,TPR,Margin over 75% of the first effect,849734,-0.06,-0.54,0.61
+Sex,Reweighing,TPR,Change due to the population,849734,-0.08,-0.31,0.52
+Sex,Reweighing,TPR,Change due to the outcome relation,849734,0.04,-0.55,0.68
+Sex,Reweighing,FPR,"Gap removed, 2015",849734,-0.12,-0.33,0.12
+Sex,Reweighing,FPR,"Gap removed, 2023",849734,0.09,-0.22,0.17
+Sex,Reweighing,FPR,Change,849734,0.21,-0.16,0.44
+Sex,Reweighing,FPR,Margin over 75% of the first effect,849734,0.18,-0.14,0.37
+Sex,Reweighing,FPR,Change due to the population,849734,0.04,-0.16,0.20
+Sex,Reweighing,FPR,Change due to the outcome relation,849734,0.17,-0.16,0.37

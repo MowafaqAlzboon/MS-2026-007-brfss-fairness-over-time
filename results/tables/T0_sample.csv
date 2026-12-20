@@ -1,0 +1,271 @@
+income group,item,code (0 = missing),2015,2023
+All,n,,422690,427044
+All,share of sample,,100.00,100.00
+All,diagnosed diabetes,,10.56,12.19
+All,women,,50.85,51.08
+All,age,0,1.00,1.80
+All,age,1,12.87,12.43
+All,age,2,8.11,7.37
+All,age,3,9.17,9.04
+All,age,4,7.83,7.53
+All,age,5,8.28,8.41
+All,age,6,7.37,6.43
+All,age,7,9.52,7.83
+All,age,8,8.29,7.12
+All,age,9,8.05,8.65
+All,age,10,6.41,6.98
+All,age,11,4.92,6.53
+All,age,12,3.82,4.58
+All,age,13,4.35,5.29
+All,bmi,0,8.83,10.83
+All,bmi,1,1.65,1.75
+All,bmi,2,30.77,27.20
+All,bmi,3,32.64,31.02
+All,bmi,4,26.11,29.20
+All,smoke,0,5.36,6.21
+All,smoke,1,10.68,7.24
+All,smoke,2,4.98,3.43
+All,smoke,3,23.22,22.23
+All,smoke,4,55.76,60.90
+All,active,0,11.05,0.25
+All,active,1,65.88,75.09
+All,active,2,23.07,24.66
+All,edu,0,0.42,0.57
+All,edu,1,14.30,11.51
+All,edu,2,27.83,27.09
+All,edu,3,31.10,29.93
+All,edu,4,26.36,30.90
+All,chd,0,0.73,0.96
+All,chd,1,6.33,6.44
+All,chd,2,92.95,92.60
+All,htn,0,0.29,0.45
+All,htn,1,67.86,65.14
+All,htn,2,31.85,34.41
+All,genhlth,0,0.29,0.29
+All,genhlth,1,18.94,15.86
+All,genhlth,2,31.66,31.07
+All,genhlth,3,31.50,33.50
+All,genhlth,4,12.99,14.84
+All,genhlth,5,4.62,4.44
+All,stroke,0,0.22,0.26
+All,stroke,1,2.99,3.39
+All,stroke,2,96.79,96.35
+All,walk,0,4.06,4.87
+All,walk,1,13.07,12.94
+All,walk,2,82.86,82.19
+"Below $25,000",n,,93285,49407
+"Below $25,000",share of sample,,23.81,12.39
+"Below $25,000",diagnosed diabetes,,15.30,18.99
+"Below $25,000",women,,55.87,57.61
+"Below $25,000",age,0,0.41,0.78
+"Below $25,000",age,1,15.25,12.64
+"Below $25,000",age,2,8.88,7.42
+"Below $25,000",age,3,9.15,8.50
+"Below $25,000",age,4,7.34,6.91
+"Below $25,000",age,5,7.46,7.50
+"Below $25,000",age,6,6.66,5.69
+"Below $25,000",age,7,8.63,7.04
+"Below $25,000",age,8,7.77,7.66
+"Below $25,000",age,9,7.66,10.29
+"Below $25,000",age,10,6.04,7.95
+"Below $25,000",age,11,5.05,7.28
+"Below $25,000",age,12,4.30,4.33
+"Below $25,000",age,13,5.41,6.01
+"Below $25,000",bmi,0,7.65,10.56
+"Below $25,000",bmi,1,2.14,2.58
+"Below $25,000",bmi,2,28.93,26.42
+"Below $25,000",bmi,3,30.42,27.76
+"Below $25,000",bmi,4,30.86,32.69
+"Below $25,000",smoke,0,4.41,3.82
+"Below $25,000",smoke,1,16.77,13.09
+"Below $25,000",smoke,2,7.14,6.14
+"Below $25,000",smoke,3,20.79,20.66
+"Below $25,000",smoke,4,50.90,56.30
+"Below $25,000",active,0,11.20,0.29
+"Below $25,000",active,1,57.15,58.47
+"Below $25,000",active,2,31.65,41.24
+"Below $25,000",edu,0,0.28,0.44
+"Below $25,000",edu,1,30.13,31.08
+"Below $25,000",edu,2,34.24,34.18
+"Below $25,000",edu,3,27.28,25.06
+"Below $25,000",edu,4,8.07,9.24
+"Below $25,000",chd,0,1.17,1.85
+"Below $25,000",chd,1,9.32,10.59
+"Below $25,000",chd,2,89.51,87.57
+"Below $25,000",htn,0,0.28,0.52
+"Below $25,000",htn,1,62.64,57.65
+"Below $25,000",htn,2,37.08,41.83
+"Below $25,000",genhlth,0,0.38,0.48
+"Below $25,000",genhlth,1,12.60,10.41
+"Below $25,000",genhlth,2,19.91,16.23
+"Below $25,000",genhlth,3,34.57,33.77
+"Below $25,000",genhlth,4,22.66,27.71
+"Below $25,000",genhlth,5,9.87,11.39
+"Below $25,000",stroke,0,0.35,0.45
+"Below $25,000",stroke,1,5.06,6.35
+"Below $25,000",stroke,2,94.59,93.20
+"Below $25,000",walk,0,3.07,2.51
+"Below $25,000",walk,1,23.85,29.30
+"Below $25,000",walk,2,73.08,68.19
+"$25,000 to $74,999",n,,143702,141804
+"$25,000 to $74,999",share of sample,,32.47,31.38
+"$25,000 to $74,999",diagnosed diabetes,,10.43,13.73
+"$25,000 to $74,999",women,,48.59,51.65
+"$25,000 to $74,999",age,0,0.51,0.86
+"$25,000 to $74,999",age,1,10.79,12.99
+"$25,000 to $74,999",age,2,9.84,8.73
+"$25,000 to $74,999",age,3,9.98,9.46
+"$25,000 to $74,999",age,4,7.61,7.06
+"$25,000 to $74,999",age,5,7.69,7.43
+"$25,000 to $74,999",age,6,6.74,5.21
+"$25,000 to $74,999",age,7,9.03,6.44
+"$25,000 to $74,999",age,8,7.78,6.01
+"$25,000 to $74,999",age,9,8.59,8.40
+"$25,000 to $74,999",age,10,7.31,7.80
+"$25,000 to $74,999",age,11,5.49,7.73
+"$25,000 to $74,999",age,12,4.29,5.58
+"$25,000 to $74,999",age,13,4.35,6.31
+"$25,000 to $74,999",bmi,0,5.27,6.42
+"$25,000 to $74,999",bmi,1,1.29,1.70
+"$25,000 to $74,999",bmi,2,29.95,26.38
+"$25,000 to $74,999",bmi,3,34.69,32.38
+"$25,000 to $74,999",bmi,4,28.81,33.13
+"$25,000 to $74,999",smoke,0,3.40,3.41
+"$25,000 to $74,999",smoke,1,11.30,9.33
+"$25,000 to $74,999",smoke,2,5.42,3.94
+"$25,000 to $74,999",smoke,3,26.06,24.37
+"$25,000 to $74,999",smoke,4,53.83,58.96
+"$25,000 to $74,999",active,0,8.68,0.21
+"$25,000 to $74,999",active,1,67.60,72.26
+"$25,000 to $74,999",active,2,23.73,27.53
+"$25,000 to $74,999",edu,0,0.14,0.31
+"$25,000 to $74,999",edu,1,9.98,11.22
+"$25,000 to $74,999",edu,2,30.47,32.56
+"$25,000 to $74,999",edu,3,36.71,34.42
+"$25,000 to $74,999",edu,4,22.70,21.48
+"$25,000 to $74,999",chd,0,0.51,0.86
+"$25,000 to $74,999",chd,1,6.37,7.33
+"$25,000 to $74,999",chd,2,93.11,91.81
+"$25,000 to $74,999",htn,0,0.17,0.33
+"$25,000 to $74,999",htn,1,66.85,63.30
+"$25,000 to $74,999",htn,2,32.97,36.37
+"$25,000 to $74,999",genhlth,0,0.20,0.24
+"$25,000 to $74,999",genhlth,1,17.57,13.26
+"$25,000 to $74,999",genhlth,2,33.59,28.62
+"$25,000 to $74,999",genhlth,3,33.76,36.54
+"$25,000 to $74,999",genhlth,4,11.64,16.79
+"$25,000 to $74,999",genhlth,5,3.25,4.55
+"$25,000 to $74,999",stroke,0,0.14,0.25
+"$25,000 to $74,999",stroke,1,2.69,3.97
+"$25,000 to $74,999",stroke,2,97.16,95.78
+"$25,000 to $74,999",walk,0,2.44,2.29
+"$25,000 to $74,999",walk,1,11.64,14.52
+"$25,000 to $74,999",walk,2,85.92,83.19
+"$75,000 or more",n,,111260,150705
+"$75,000 or more",share of sample,,26.47,34.56
+"$75,000 or more",diagnosed diabetes,,6.69,8.41
+"$75,000 or more",women,,45.29,45.53
+"$75,000 or more",age,0,0.62,0.91
+"$75,000 or more",age,1,8.05,8.49
+"$75,000 or more",age,2,6.07,6.40
+"$75,000 or more",age,3,9.93,10.13
+"$75,000 or more",age,4,10.12,9.53
+"$75,000 or more",age,5,11.51,11.20
+"$75,000 or more",age,6,10.26,9.03
+"$75,000 or more",age,7,12.44,10.65
+"$75,000 or more",age,8,10.32,8.65
+"$75,000 or more",age,9,8.28,8.72
+"$75,000 or more",age,10,5.47,5.93
+"$75,000 or more",age,11,3.37,4.77
+"$75,000 or more",age,12,1.97,3.10
+"$75,000 or more",age,13,1.58,2.50
+"$75,000 or more",bmi,0,4.45,4.50
+"$75,000 or more",bmi,1,1.20,1.25
+"$75,000 or more",bmi,2,33.77,28.95
+"$75,000 or more",bmi,3,37.14,35.40
+"$75,000 or more",bmi,4,23.44,29.90
+"$75,000 or more",smoke,0,3.12,2.90
+"$75,000 or more",smoke,1,5.87,4.45
+"$75,000 or more",smoke,2,3.21,2.45
+"$75,000 or more",smoke,3,24.90,23.97
+"$75,000 or more",smoke,4,62.91,66.22
+"$75,000 or more",active,0,7.21,0.11
+"$75,000 or more",active,1,77.94,86.30
+"$75,000 or more",active,2,14.85,13.59
+"$75,000 or more",edu,0,0.13,0.16
+"$75,000 or more",edu,1,2.60,2.41
+"$75,000 or more",edu,2,16.20,17.22
+"$75,000 or more",edu,3,29.42,29.04
+"$75,000 or more",edu,4,51.65,51.18
+"$75,000 or more",chd,0,0.24,0.35
+"$75,000 or more",chd,1,3.51,4.20
+"$75,000 or more",chd,2,96.25,95.45
+"$75,000 or more",htn,0,0.12,0.19
+"$75,000 or more",htn,1,73.57,69.37
+"$75,000 or more",htn,2,26.32,30.43
+"$75,000 or more",genhlth,0,0.10,0.09
+"$75,000 or more",genhlth,1,26.95,20.31
+"$75,000 or more",genhlth,2,41.88,40.54
+"$75,000 or more",genhlth,3,24.77,29.85
+"$75,000 or more",genhlth,4,5.11,7.69
+"$75,000 or more",genhlth,5,1.19,1.52
+"$75,000 or more",stroke,0,0.07,0.10
+"$75,000 or more",stroke,1,1.21,1.72
+"$75,000 or more",stroke,2,98.72,98.18
+"$75,000 or more",walk,0,1.93,1.83
+"$75,000 or more",walk,1,4.87,5.56
+"$75,000 or more",walk,2,93.19,92.61
+Not reported,n,,74443,85128
+Not reported,share of sample,,17.25,21.68
+Not reported,diagnosed diabetes,,10.23,12.08
+Not reported,women,,56.74,55.37
+Not reported,age,0,3.31,5.17
+Not reported,age,1,20.90,17.81
+Not reported,age,2,6.91,6.91
+Not reported,age,3,6.51,7.02
+Not reported,age,4,5.41,5.35
+Not reported,age,5,5.60,5.90
+Not reported,age,6,5.08,4.46
+Not reported,age,7,7.22,5.80
+Not reported,age,8,6.85,5.99
+Not reported,age,9,7.20,7.95
+Not reported,age,10,6.68,6.93
+Not reported,age,11,6.07,7.19
+Not reported,age,12,5.12,5.65
+Not reported,age,13,7.16,7.86
+Not reported,bmi,0,23.91,27.47
+Not reported,bmi,1,2.34,2.13
+Not reported,bmi,2,30.25,26.07
+Not reported,bmi,3,24.93,23.94
+Not reported,bmi,4,18.56,20.39
+Not reported,smoke,0,13.78,16.88
+Not reported,smoke,1,8.52,5.31
+Not reported,smoke,2,3.92,2.71
+Not reported,smoke,3,18.64,17.26
+Not reported,smoke,4,55.15,57.85
+Not reported,active,0,21.21,0.51
+Not reported,active,1,56.21,70.81
+Not reported,active,2,22.58,28.69
+Not reported,edu,0,1.56,1.68
+Not reported,edu,1,18.52,15.26
+Not reported,edu,2,31.85,30.87
+Not reported,edu,3,28.38,27.61
+Not reported,edu,4,19.68,24.58
+Not reported,chd,0,1.26,1.57
+Not reported,chd,1,6.42,6.34
+Not reported,chd,2,92.32,92.09
+Not reported,htn,0,0.78,1.00
+Not reported,htn,1,68.23,65.34
+Not reported,htn,2,30.98,33.66
+Not reported,genhlth,0,0.64,0.59
+Not reported,genhlth,1,17.96,15.63
+Not reported,genhlth,2,28.55,28.02
+Not reported,genhlth,3,33.35,34.74
+Not reported,genhlth,4,14.27,16.05
+Not reported,genhlth,5,5.23,4.96
+Not reported,stroke,0,0.39,0.42
+Not reported,stroke,1,3.43,3.52
+Not reported,stroke,2,96.17,96.06
+Not reported,walk,0,11.75,14.83
+Not reported,walk,1,13.47,13.06
+Not reported,walk,2,74.78,72.11
